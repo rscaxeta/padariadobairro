@@ -1,0 +1,10 @@
+/* seletor*global é usado para fazer o reset da pagina */
+*{
+/* propriedade:valor: */
+margin: 0;
+/* estamos zerando toda margem do site */
+padding: 0;
+/* padding é o espaçamento interno da tag */
+box-sizing: border-box;
+/* ele calcula de forma inteligente o estilo */
+}

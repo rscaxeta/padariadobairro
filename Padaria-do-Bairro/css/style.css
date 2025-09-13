@@ -1,0 +1,223 @@
+h1{
+    background-color: blue;
+    text-align: center;
+    
+
+}
+.imagem1{
+    width: 100vw;
+
+}
+.link{
+    display: block;
+    color: deeppink;
+    background-color:aquamarine;
+    border-radius:10px ;
+    width: 10vw;
+    padding: 10px;
+    text-decoration: none;
+    margin-top:30px ;
+}
+
+
+.link:hover{
+    background-color: brown;
+    color: black;
+}
+.logomarca{
+   display: block;
+   margin: 50px auto; 
+  width: 200px;
+  height: auto;
+  
+
+   
+}
+   
+section{
+    background-color: darkgray;
+    padding:15px ;
+}
+.historia{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 50px;
+    text-align:center;
+  margin-top: 100px;
+}
+.Sobre{
+    text-align: center;
+    padding-bottom: 150px;
+    font-size: 30px;
+   
+   
+   
+
+}
+
+  
+.título-produto{
+    background-color: aquamarine;
+    padding: 30px;
+    text-align: center;
+    font: size 40px;
+}
+.croissants{
+    text-align: center;
+    padding: 40px;
+    font-size: 40px;
+
+    
+}
+.bolos{
+    text-align: center;
+    padding: 40px;
+    font-size: 40px;
+}
+.salgados{
+    text-align: center;
+    padding: 40px;
+    font-size: 40px;
+
+}
+.imagem2{
+    width: 50vw;
+    
+}
+.bolos{
+    text-align: center;
+    padding:15px ;
+}
+.imagem3{
+    width: 90wv;
+}
+.salgados{
+    text-align: center;
+    padding: 15px;
+}
+.imagem4{
+    width: 90wv;
+}
+.comentário{
+    background-color: navajowhite;
+     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+     text-align: center;
+     padding: 15px;
+}
+.fotos{
+    background-color: rgb(158, 149, 136);
+    padding: 80px 80px;
+}
+.diferencial{
+    text-align: center;
+    padding: 20px;
+    background-color: rgb(143, 209, 187);
+    
+
+}
+.lista{
+    background-color: rgb(158, 149, 136); 
+    list-style: none;
+    padding: 25px;
+    font-size: large; 
+    text-align: center;   
+}
+.lembrete{
+    text-align: center;
+    background-color:rgb(143, 209, 187);
+    padding: 25px;
+ 
+}
+.produtos-para-encomendas{
+    list-style: none;
+    padding: 20px;
+    background-color: bisque;
+    text-align: center;
+    font-size: 35px;
+  
+    
+}
+.button{
+    padding: 8px 15px;
+    font-size: 14px; color: black;
+    background-color: aquamarine;
+    border-radius: 10px;
+    margin-left:10px ;
+    display: flex;
+    justify-content: space-around;
+    
+    
+    
+
+}
+.button:hover{
+    background-color: brown;
+}
+.agendamento{
+    background-color:  rgb(158, 149, 136);
+    padding: 15px;
+    font-size: large;
+}
+.atendimento{
+    text-align: center;
+    padding: 15px;
+}
+.horarios{
+    padding: 30px;
+    background-color: beige;
+    list-style: none;
+    text-align: center;
+
+}
+.fotos1{
+    background-color: bisque;
+}
+.fotos2{
+    background-color: bisque;
+    
+}
+.video{
+  text-align: center;
+  padding: 10px;
+}
+.video1{
+    text-align: center;
+}
+.video2{
+    width: 600px;
+    height: auto;
+    max-width: 100%;
+    display: block;
+    margin: 0 auto;
+
+}
+.cardapio{
+    display: flex;
+    justify-content: space-around;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+.rodape{
+    background-color: rgb(158, 149, 136); ;
+    padding: 20px;
+}
+
+@media (max-width:800px){
+h1{
+    background-color: blanchedalmond;
+}
+.historia{
+    color: blanchedalmond;
+}
+}
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="./index.html">Inicio</a>
+            
+        </nav>
+    </header>
+<main>
+    <h1>Formulário de Pedidos Especiais</h1>
+    <form>
+        <fieldset>
+            <legend>Encomendas Personalizadas</legend>
+            <section>
+                <h3>Dados do Cliente</h3> <br>
+            <label>
+                Nome Completo:
+                <input required type="text">
+            </label> <br><br>
+            <label>
+                Telefone:
+            <input required type="tel">
+
+            </label> <br><br>
+            <label>
+                Email:
+                <input required type="email">
+            </label> <br><br>
+            </section>
+            <section>
+                <h3>Detalhes do Pedido</h3>
+            <h4>Tipo de Produto</h4>
+        
+            <label>
+                
+                <input type="radio">
+                Bolo
+                
+                 </label>
+                 <label>
+                    <input type="radio" >
+                    Torta
+                 </label>
+                 <label >
+                    <input type="radio">
+                    Salgado
+                 </label> <br>
+            
+                <h4>Tipos de Sabor/Recheio: </h4>
+                <label>
+                    
+                   <select name="" id="">
+                    <option value="">Selecione</option>
+                    <option value="">Chocolate</option>
+                    <option value="">Morango</option>
+                    <option value="">Baunilha</option>
+                    <option value="">Abacaxi</option>
+                   </select>
+                </label> <br><br>
+                <label >
+                    Tamanho:
+                    <input type="radio">
+                    Pequeno
+                </label>
+                <label >
+                    <input type="radio">
+                    Médio
+                </label>
+                <label >
+                    <input type="radio" >
+                    Grande
+                </label> <br><br>
+                <label >
+                    Data da Entrega
+                    <input type="date" name="" id="" required>
+                </label>
+                <section>
+                    <h4>Informações Adcionais</h4>
+                    <label>
+                        <textarea name="" id=""></textarea>
+
+                    </label> <br><br>
+                    <label>
+                        <input type="number">
+                        Orçmento Máximo
+                    </label>
+                </section>
+                <button type="submit">Enviar</button>
+
+
+            
+
+        
+        </fieldset>
+
+    </form>
+</main>    
+</body>
+</html>
